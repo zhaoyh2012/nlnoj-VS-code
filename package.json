@@ -1,0 +1,49 @@
+{
+  "name": "nlnoj-vscode",
+  "displayName": "NLNOJ",
+  "description": "NLNOJ tools for Visual Studio Code",
+  "version": "0.0.1",
+  "publisher": "nlnoj",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onCommand:nlnoj-vscode.hello",
+    "onCommand:nlnoj-vscode.setToken",
+    "onCommand:nlnoj-vscode.clearToken",
+    "onCommand:nlnoj-vscode.submitCurrentFile"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "nlnoj-vscode.hello",
+        "title": "NLNOJ: Say Hello"
+      },
+      {
+        "command": "nlnoj-vscode.setToken",
+        "title": "NLNOJ: Set Automation Token"
+      },
+      {
+        "command": "nlnoj-vscode.clearToken",
+        "title": "NLNOJ: Clear Automation Token"
+      },
+      {
+        "command": "nlnoj-vscode.submitCurrentFile",
+        "title": "NLNOJ: Submit Current File"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.0.0"
+  }
+}
